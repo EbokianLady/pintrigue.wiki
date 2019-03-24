@@ -17,10 +17,14 @@
 * * ProfileComponent
 * * BoardIndex
 * * * BoardIndexItem
+* * BoardNewForm (onClick)
+* * PinNewForm (onClick)
 * `/users/:userId/pins`
 * * ProfileComponent
 * * PinIndex
 * * * PinIndexItem
+* * BoardNewForm (onClick)
+* * PinNewForm (onClick)
 * `/users/:userId/followers`
 * * FollowsHeaderComponent
 * * FollowersComponent
@@ -33,12 +37,16 @@
 * * FollowsHeaderComponent
 * * FollowingBoardComponent
 * * * FollowingBoardIndexItem
+* `/users/:userId/edit`
+* * EditUserForm
 * `/boards/:boardId`
 * * BoardShow
-* * PinIndex
 * * * PinIndexItem
+* * BoardEditForm (onClick)
+* * PinNewForm (onClick)
 * `/pins/:pinId`
 * * PinShow
+* * PinEditForm (onClick)
 
 
 
