@@ -33,6 +33,12 @@
 * * FollowsHeaderComponent
 * * FollowingBoardComponent
 * * * FollowingBoardIndexItem
+* `/boards/:boardId`
+* * BoardShow
+* * PinIndex
+* * * PinIndexItem
+* `/pins/:pinId`
+* * PinShow
 
 
 
