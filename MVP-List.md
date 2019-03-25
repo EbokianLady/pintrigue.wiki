@@ -40,3 +40,4 @@ Pintrigue, for the curious and inspired. A place where you can pin cool ideas, p
 * Bonus: notifications
 * Bonus: private boards
 * Bonus: likes
+* Bonus: categories
