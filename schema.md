@@ -6,7 +6,6 @@
 |`session_token`|string|not null, indexed, unique|
 |`password_digest`|string|not null|
 |`username`|string|not null, unique|
-|`age`|integer|not null|
 |`first_name`|string||
 |`last_name`|string||
 |`location`|string||
@@ -23,7 +22,6 @@
 |`creator_id`|integer|not null, indexed, foreign_key|
 |`name`|string|not null|
 |`description`|text||
-|`category`|string|not null|
 |`is_public`|boolean|default true|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
@@ -44,30 +42,19 @@
 * `board_id` references `boards`
 * index on `board_id`
 
-## user_follows
+## follows
 | column name | data type | details |
 |:-|:-:|:-|
 |`id`|integer|not null, primary key|
 |`follower_id`|integer|not null, indexed, foreign key|
-|`followee_id`|integer|not null, indexed, foreign key|
+|`followed_type`|string|not null, indexed|
+|`followed_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `follower_id` references `users`
-* `followee_id` references `users`
-* index on `[:follower_id, :followee_id], unique: true`
-* index on `follower_id`
-
-## board_follows
-| column name | data type | details |
-|:-|:-:|:-|
-|`id`|integer|not null, primary key|
-|`follower_id`|integer|not null, indexed, foreign key|
-|`board_id`|integer|not null, indexed, foreign key|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
-* `follower_id` references `users`
-* `board_id` references `boards`
-* index on `[:follower_id, :board_id], unique: true`
+* `followed_type` references `users` or `boards`
+* `followed_id` references the `primary_id` on the type's table
+* index on `[:followed_type, :followed_id], unique: true`
 * index on `follower_id`
 
 ## likes
