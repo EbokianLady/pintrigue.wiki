@@ -32,15 +32,24 @@
 | column name | data type | details |
 |:-|:-:|:-|
 |`id`|integer|not null, primary key|
-|`board_id`|integer|not null, indexed, foreign_key|
-|`title`|string|not null|
-|`description`|text||
 |`link_url`|string|null|
 |`image_url`|string|null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+
+## pin_joins
+| column name | data type | details |
+|:-|:-:|:-|
+|`id`|integer|not null, primary key|
+|`pin_id`|integer|not null, indexed, foreign_key|
+|`board_id`|integer|not null, indexed, foreign_key|
+|`description`|text||
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `pin_id` references `pins`
 * `board_id` references `boards`
 * index on `board_id`
+* index on `pin_id`
 
 ## follows
 | column name | data type | details |
