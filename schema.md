@@ -8,6 +8,7 @@
 |`username`|string|not null, unique|
 |`first_name`|string||
 |`last_name`|string||
+|`description`|string||
 |`location`|string||
 |`photo_url`|string||
 |`created_at`|datetime|not null|
