@@ -1,6 +1,6 @@
 Welcome to the Pintrigue wiki!
 
-![](https://github.com/EbokianLady/pintrigue/blob/master/app/assets/images/readme_images/sign_in.jpg)
+![image](https://github.com/EbokianLady/pintrigue/blob/master/app/assets/images/readme_images/sign_in.jpg)
 
 ## Pintrigue Design Documents
 * [MVP list](https://github.com/EbokianLady/pintrigue/wiki/MVP-List)
